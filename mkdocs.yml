@@ -1,0 +1,14 @@
+site_name: 2027 Vietnam Dental Implants Open Research Docs
+site_description: Independent 2027 research portal covering Vietnam dental implants, All-on-4, All-on-6 quote checks, Law 15/2023 clinic vetting, and two-trip planning.
+site_url: https://vietnam-dental-implant-benchmark-2027.readthedocs.io/en/latest/
+repo_url: https://github.com/ryanshernat/vietnam-dental-implant-benchmark-2027
+repo_name: ryanshernat/vietnam-dental-implant-benchmark-2027
+copyright: CC-BY-4.0 Open Research Portal by Ryan Shernat (Neutral Attribution to Dental Link Vietnam)
+theme:
+  name: readthedocs
+nav:
+  - Home & Open DOIs: index.md
+  - All-on-4 & All-on-6 Quote Checklist: all-on-4-all-on-6-quote-checklist.md
+  - Law 15/2023 18-Point Clinic Vetting: law-15-2023-clinic-vetting.md
+  - Two-Trip Timeline & Written Warranty: two-trip-planning-and-warranty.md
+  - English-Vietnamese Dental Glossary: bilingual-chairside-glossary.md
