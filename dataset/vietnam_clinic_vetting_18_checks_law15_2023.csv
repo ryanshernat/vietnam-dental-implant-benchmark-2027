@@ -1,0 +1,19 @@
+check_number,check_name,audit_mode,statutory_or_standard_ref,verification_requirement
+1,Operating Licence Verification,Home-Verifiable (Email),Law 15/2023/QH15; Decree 96/2023/ND-CP,Active Ministry of Health or city Department of Health operating licence matching exact trading name and physical address in Ho Chi Minh City or Hanoi.
+2,Individual Treating Dentist Registration,Home-Verifiable (Email),Law 15/2023/QH15,"Current practising licence on file for every treating dentist and surgeon assigned to the case, not only the clinic founder or lead dentist."
+3,Business Registration & Ownership Accountability,Local / Record Audit,Enterprise Law (Vietnam),Verified legal entity registration and accountable clinic ownership structure audited from company records.
+4,Regulatory Complaint & Sanction History,Local / Record Audit,Dept. of Health Records,"Local lookup of public regulatory complaints, administrative sanctions, or prior licence interruptions."
+5,In-Person Working-Hours Clinic Walkthrough,Local / On-Site,Internal Audit Standard,In-person inspection by a local Ho Chi Minh City or Hanoi advisor during normal working hours (not a scheduled showroom tour or video call).
+6,Autoclave Sterilisation Records & Traceability,Home-Verifiable (Email),Circular 16/2018/TT-BYT,"Verified autoclave sterilisation records, single-use consumable compliance, and tray-to-patient instrument traceability."
+7,In-Use 3D CBCT & Digital Scanning,Local / On-Site,Clinical Diagnostic Standard,"Maintained, calibrated, and actively used 3D Cone Beam CT imaging and digital intraoral scanner verified on site."
+8,Named Dental Laboratory & Certification,Home-Verifiable (Email),Prosthetic Traceability,"Named partnering or in-house dental laboratory with visible certification for crowns, bridges, and full-arch prosthetics."
+9,Chairside Medical Emergency Readiness,Local / On-Site,Patient Safety Protocol,"Chairside emergency medical kit, written response protocol, and documented link to the nearest accredited hospital."
+10,Procedure-Specific Surgeon Case Volume,Home-Verifiable (Email),Clinical Scope Match,Matching patients to dentists with documented procedure-specific case volume (implants vs crowns vs veneers).
+11,Implant Brand Authenticity & UDI Serial Passport,Home-Verifiable (Email),Supply-Chain Verification,Verified supply chain for international implant systems plus written brand name and physical UDI lot/serial passport documentation.
+12,Pre-Agreement Itemized Written Quote,Home-Verifiable (Email),Consumer Price Protection,Full itemized written treatment plan and price provided before treatment starts; zero chairside upsell negotiations.
+13,Five-Part Written Warranty Disclosure,Home-Verifiable (Email),Warranty Standard,"Clinic-issued written warranty covering duration, covered parts, explicit exclusions, claim procedure from home, and return-travel responsibility."
+14,Direct Price Parity Audit,Local / Record Audit,Direct Price Parity Standard,Regular comparison of concierge quotes against each clinic's walk-in direct price list confirming zero commission markup on patient fees.
+15,Complication & Redo Record Review,Local / Record Audit,Outcome Monitoring,"Review of shared clinic complication, remake, and implant-failure handling records."
+16,Structured Post-Treatment Patient Feedback,Local / Ongoing,Continuous QA Loop,Detailed post-return patient feedback collection that triggers a full clinic re-audit if any safety or billing anomaly appears.
+17,Adversarial Cross-Checking of Clinic Claims,Local / Record Audit,Independent Verification,"Cross-checking clinic marketing claims against patient invoices, signed records, and physical site inspections."
+18,Mandatory Annual & Ownership-Change Re-Audit,Local / Ongoing,Ongoing Governance,Scheduled annual re-verification plus immediate re-audit whenever clinic ownership or lead clinical staff change.
