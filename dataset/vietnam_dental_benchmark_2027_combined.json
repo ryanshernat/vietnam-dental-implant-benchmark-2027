@@ -1,0 +1,462 @@
+{
+  "title": "2027 Vietnam Dental Implant Pricing, Law 15/2023 Clinic Vetting, Two-Trip Budget & Bilingual Terminology Benchmark Dataset",
+  "version": "2027.1.0",
+  "date_published": "2026-12-28",
+  "data_reviewed_date": "2026-12-25",
+  "license": "CC-BY-4.0",
+  "geographic_scope": [
+    "Ho Chi Minh City, Vietnam",
+    "Hanoi, Vietnam"
+  ],
+  "comparison_markets": [
+    "Australia (AUD)",
+    "New Zealand (NZD)",
+    "United States (USD)",
+    "United Kingdom (GBP)",
+    "Canada (CAD)"
+  ],
+  "publisher": {
+    "name": "Dental Link Vietnam",
+    "url": "https://www.dentallinkvn.com/",
+    "source_report_url": "https://www.dentallinkvn.com/vietnam-dental-prices-2027-benchmark-report/",
+    "vetting_standard_url": "https://www.dentallinkvn.com/dental-clinic-vietnam-vetting/",
+    "author": "Jordan Williams",
+    "contact_email": "info@dentallinkvn.com"
+  },
+  "governance_and_limitations": {
+    "not_a_clinic": "Dental Link Vietnam is a free dental concierge, not a dental clinic, and provides no medical diagnosis or clinical advice.",
+    "clinic_anonymity": "No partner or market dental clinic names are published in this open benchmark to maintain neutral comparison.",
+    "commission_disclosure": "Dental Link is 100% free for patients, takes zero deposits, and receives a fixed equal commission from partner clinics after completed treatment, verified against direct clinic price lists under Check 14.",
+    "malpractice_exclusion": "Professional indemnity and malpractice insurance is explicitly NOT one of the 18 checks; patients are instructed to ask treating clinics directly."
+  },
+  "tables": {
+    "price_benchmark_2027": [
+      {
+        "treatment": "Single dental implant (post, abutment, crown)",
+        "vietnam_vetted_min": "From US$950",
+        "vietnam_currency": "USD",
+        "australia_range": "A$3,000 to A$7,000",
+        "new_zealand_range": "NZ$5,000 to NZ$8,000",
+        "united_states_range": "US$3,000 to US$6,000",
+        "united_kingdom_range": "GBP 2,400 to GBP 3,900",
+        "canada_range": "C$3,000 to C$6,500",
+        "verification_status": "Vetted clinic starting price (extractions, bone grafts, and sinus lifts quoted separately)",
+        "source_notes": "Dental Link vetted clinic price lists (HCMC & Hanoi); NZDA 2025 survey; Pearl US cost guide; published AU/UK/CA guides"
+      },
+      {
+        "treatment": "All-on-4 full arch (1 arch, implants only in Vietnam)",
+        "vietnam_vetted_min": "From US$3,900",
+        "vietnam_currency": "USD",
+        "australia_range": "A$20,000 to A$35,000",
+        "new_zealand_range": "Up to NZ$45,000",
+        "united_states_range": "US$14,720 to US$38,610",
+        "united_kingdom_range": "Up to GBP 30,000",
+        "canada_range": "Up to C$35,000",
+        "verification_status": "Vetted clinic starting price for 4 implants; final fixed arch (acrylic or zirconia) priced on top after 3D CBCT scan",
+        "source_notes": "Dental Link vetted clinic lists; Melbourne 2026 All-on-4 guide; Pearl US cost guide; Finder AU"
+      },
+      {
+        "treatment": "Full mouth All-on-4 (2 arches, upper and lower)",
+        "vietnam_vetted_min": "From US$7,800",
+        "vietnam_currency": "USD",
+        "australia_range": "A$40,000 to A$70,000",
+        "new_zealand_range": "Up to NZ$90,000",
+        "united_states_range": "US$29,440 to US$77,220",
+        "united_kingdom_range": "Up to GBP 60,000",
+        "canada_range": "Up to C$70,000",
+        "verification_status": "Two single-arch starting quotes combined; final fixed teeth, extractions, and grafting quoted separately",
+        "source_notes": "Calculated from two single-arch benchmarks; individualized after 3D CBCT exam"
+      },
+      {
+        "treatment": "All-on-6 full arch (1 arch, six implants)",
+        "vietnam_vetted_min": "Quoted after 3D CBCT scan",
+        "vietnam_currency": "USD",
+        "australia_range": "Case-by-case quote",
+        "new_zealand_range": "Case-by-case quote",
+        "united_states_range": "Case-by-case quote",
+        "united_kingdom_range": "Case-by-case quote",
+        "canada_range": "Case-by-case quote",
+        "verification_status": "Case-by-case written quote after X-ray or 3D CBCT scan (no generic flat chart published)",
+        "source_notes": "Dental Link pricing transparency rule: never invent flat rates for bone-dependent procedures"
+      },
+      {
+        "treatment": "Porcelain veneers (per tooth)",
+        "vietnam_vetted_min": "From US$250",
+        "vietnam_currency": "USD",
+        "australia_range": "Not published in this table",
+        "new_zealand_range": "Not published in this table",
+        "united_states_range": "Not published in this table",
+        "united_kingdom_range": "Not published in this table",
+        "canada_range": "Not published in this table",
+        "verification_status": "Unverified market starting guide; exact clinic fee verified per written quote",
+        "source_notes": "Published market starting guide flagged explicitly as unverified against every clinic list"
+      },
+      {
+        "treatment": "Dental crowns (per tooth)",
+        "vietnam_vetted_min": "From US$150",
+        "vietnam_currency": "USD",
+        "australia_range": "Not published in this table",
+        "new_zealand_range": "Not published in this table",
+        "united_states_range": "Not published in this table",
+        "united_kingdom_range": "Not published in this table",
+        "canada_range": "Not published in this table",
+        "verification_status": "Unverified market starting guide; material (zirconia vs porcelain-fused-metal) quoted in writing",
+        "source_notes": "Published market starting guide flagged explicitly as unverified against every clinic list"
+      },
+      {
+        "treatment": "Zygomatic implants (complex upper jaw bone loss)",
+        "vietnam_vetted_min": "About A$30,000 to A$35,000 (AUD planning band)",
+        "vietnam_currency": "AUD",
+        "australia_range": "Case-by-case specialist hospital quote",
+        "new_zealand_range": "Case-by-case specialist hospital quote",
+        "united_states_range": "Case-by-case specialist hospital quote",
+        "united_kingdom_range": "Case-by-case specialist hospital quote",
+        "canada_range": "Case-by-case specialist hospital quote",
+        "verification_status": "Rough internal AUD planning band only; not a sourced flat Vietnam clinic quote",
+        "source_notes": "Requires hospital-grade surgical setting and specialist evaluation after 3D CBCT scan"
+      }
+    ],
+    "clinic_vetting_18_checks": [
+      {
+        "check_number": 1,
+        "check_name": "Operating Licence Verification",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Law 15/2023/QH15; Decree 96/2023/ND-CP",
+        "verification_requirement": "Active Ministry of Health or city Department of Health operating licence matching exact trading name and physical address in Ho Chi Minh City or Hanoi."
+      },
+      {
+        "check_number": 2,
+        "check_name": "Individual Treating Dentist Registration",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Law 15/2023/QH15",
+        "verification_requirement": "Current practising licence on file for every treating dentist and surgeon assigned to the case, not only the clinic founder or lead dentist."
+      },
+      {
+        "check_number": 3,
+        "check_name": "Business Registration & Ownership Accountability",
+        "audit_mode": "Local / Record Audit",
+        "statutory_or_standard_ref": "Enterprise Law (Vietnam)",
+        "verification_requirement": "Verified legal entity registration and accountable clinic ownership structure audited from company records."
+      },
+      {
+        "check_number": 4,
+        "check_name": "Regulatory Complaint & Sanction History",
+        "audit_mode": "Local / Record Audit",
+        "statutory_or_standard_ref": "Dept. of Health Records",
+        "verification_requirement": "Local lookup of public regulatory complaints, administrative sanctions, or prior licence interruptions."
+      },
+      {
+        "check_number": 5,
+        "check_name": "In-Person Working-Hours Clinic Walkthrough",
+        "audit_mode": "Local / On-Site",
+        "statutory_or_standard_ref": "Internal Audit Standard",
+        "verification_requirement": "In-person inspection by a local Ho Chi Minh City or Hanoi advisor during normal working hours (not a scheduled showroom tour or video call)."
+      },
+      {
+        "check_number": 6,
+        "check_name": "Autoclave Sterilisation Records & Traceability",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Circular 16/2018/TT-BYT",
+        "verification_requirement": "Verified autoclave sterilisation records, single-use consumable compliance, and tray-to-patient instrument traceability."
+      },
+      {
+        "check_number": 7,
+        "check_name": "In-Use 3D CBCT & Digital Scanning",
+        "audit_mode": "Local / On-Site",
+        "statutory_or_standard_ref": "Clinical Diagnostic Standard",
+        "verification_requirement": "Maintained, calibrated, and actively used 3D Cone Beam CT imaging and digital intraoral scanner verified on site."
+      },
+      {
+        "check_number": 8,
+        "check_name": "Named Dental Laboratory & Certification",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Prosthetic Traceability",
+        "verification_requirement": "Named partnering or in-house dental laboratory with visible certification for crowns, bridges, and full-arch prosthetics."
+      },
+      {
+        "check_number": 9,
+        "check_name": "Chairside Medical Emergency Readiness",
+        "audit_mode": "Local / On-Site",
+        "statutory_or_standard_ref": "Patient Safety Protocol",
+        "verification_requirement": "Chairside emergency medical kit, written response protocol, and documented link to the nearest accredited hospital."
+      },
+      {
+        "check_number": 10,
+        "check_name": "Procedure-Specific Surgeon Case Volume",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Clinical Scope Match",
+        "verification_requirement": "Matching patients to dentists with documented procedure-specific case volume (implants vs crowns vs veneers)."
+      },
+      {
+        "check_number": 11,
+        "check_name": "Implant Brand Authenticity & UDI Serial Passport",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Supply-Chain Verification",
+        "verification_requirement": "Verified supply chain for international implant systems plus written brand name and physical UDI lot/serial passport documentation."
+      },
+      {
+        "check_number": 12,
+        "check_name": "Pre-Agreement Itemized Written Quote",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Consumer Price Protection",
+        "verification_requirement": "Full itemized written treatment plan and price provided before treatment starts; zero chairside upsell negotiations."
+      },
+      {
+        "check_number": 13,
+        "check_name": "Five-Part Written Warranty Disclosure",
+        "audit_mode": "Home-Verifiable (Email)",
+        "statutory_or_standard_ref": "Warranty Standard",
+        "verification_requirement": "Clinic-issued written warranty covering duration, covered parts, explicit exclusions, claim procedure from home, and return-travel responsibility."
+      },
+      {
+        "check_number": 14,
+        "check_name": "Direct Price Parity Audit",
+        "audit_mode": "Local / Record Audit",
+        "statutory_or_standard_ref": "Direct Price Parity Standard",
+        "verification_requirement": "Regular comparison of concierge quotes against each clinic's walk-in direct price list confirming zero commission markup on patient fees."
+      },
+      {
+        "check_number": 15,
+        "check_name": "Complication & Redo Record Review",
+        "audit_mode": "Local / Record Audit",
+        "statutory_or_standard_ref": "Outcome Monitoring",
+        "verification_requirement": "Review of shared clinic complication, remake, and implant-failure handling records."
+      },
+      {
+        "check_number": 16,
+        "check_name": "Structured Post-Treatment Patient Feedback",
+        "audit_mode": "Local / Ongoing",
+        "statutory_or_standard_ref": "Continuous QA Loop",
+        "verification_requirement": "Detailed post-return patient feedback collection that triggers a full clinic re-audit if any safety or billing anomaly appears."
+      },
+      {
+        "check_number": 17,
+        "check_name": "Adversarial Cross-Checking of Clinic Claims",
+        "audit_mode": "Local / Record Audit",
+        "statutory_or_standard_ref": "Independent Verification",
+        "verification_requirement": "Cross-checking clinic marketing claims against patient invoices, signed records, and physical site inspections."
+      },
+      {
+        "check_number": 18,
+        "check_name": "Mandatory Annual & Ownership-Change Re-Audit",
+        "audit_mode": "Local / Ongoing",
+        "statutory_or_standard_ref": "Ongoing Governance",
+        "verification_requirement": "Scheduled annual re-verification plus immediate re-audit whenever clinic ownership or lead clinical staff change."
+      }
+    ],
+    "two_trip_budget_components": [
+      {
+        "stage": "Trip 1 (Clinical)",
+        "line_item": "Arrival exam & 3D CBCT scan",
+        "typical_window": "Day 1",
+        "cost_and_disclosure_note": "Sometimes bundled into implant quote; confirm in writing before booking",
+        "buyer_verification_action": "Always verify if panoramic OPG + 3D CBCT fee is waived upon proceeding"
+      },
+      {
+        "stage": "Trip 1 (Clinical)",
+        "line_item": "Extractions, bone graft or sinus lift (if needed)",
+        "typical_window": "Days 2 to 4",
+        "cost_and_disclosure_note": "Quoted case by case after 3D CBCT",
+        "buyer_verification_action": "Never assume extractions or sinus lifts are inside a base 'from' price"
+      },
+      {
+        "stage": "Trip 1 (Clinical)",
+        "line_item": "Implant post placement (single, All-on-4, or All-on-6)",
+        "typical_window": "Days 2 to 5",
+        "cost_and_disclosure_note": "Single from US$950; All-on-4 from US$3,900/arch (implants only)",
+        "buyer_verification_action": "Request sealed box opening in chair and take home the UDI serial passport"
+      },
+      {
+        "stage": "Trip 1 (Clinical)",
+        "line_item": "Temporary denture or immediate provisional bridge",
+        "typical_window": "Days 3 to 7",
+        "cost_and_disclosure_note": "Often priced separately from implant posts",
+        "buyer_verification_action": "Confirm whether temporary bridge is acrylic, removable, or fixed screw-retained"
+      },
+      {
+        "stage": "Trip 1 (Travel)",
+        "line_item": "Return international airfare + Trip 1 recovery hotel (HCMC or Hanoi)",
+        "typical_window": "5 to 10 nights",
+        "cost_and_disclosure_note": "Paid directly by patient to airlines/hotels (variable by origin)",
+        "buyer_verification_action": "Dental Link does not sell flights or hotels; plan quiet District 1/3 or Hanoi stay"
+      },
+      {
+        "stage": "Healing Gap (At Home)",
+        "line_item": "Jawbone osseointegration healing period",
+        "typical_window": "3 to 9 months",
+        "cost_and_disclosure_note": "US$0 to Dental Link (remote advisor check-ins included)",
+        "buyer_verification_action": "Ask clinic before flying home what post-op antibiotics, soft foods, and local dentist checkups are needed"
+      },
+      {
+        "stage": "Trip 2 (Clinical)",
+        "line_item": "Implant stability check, abutment fitting & digital impressions",
+        "typical_window": "Days 1 to 3",
+        "cost_and_disclosure_note": "Verify whether abutment is included in Trip 1 quote or billed at Trip 2",
+        "buyer_verification_action": "Confirm exact lab turnaround days (typically 5 to 10 working days for full-arch zirconia)"
+      },
+      {
+        "stage": "Trip 2 (Clinical)",
+        "line_item": "Final crown or fixed full-arch bridge delivery (acrylic vs zirconia)",
+        "typical_window": "Days 5 to 10",
+        "cost_and_disclosure_note": "Final fixed teeth quoted explicitly on top of Vietnam All-on-4 implant base",
+        "buyer_verification_action": "Confirm screw-retained vs cement-retained design so home dentist can service screws later"
+      },
+      {
+        "stage": "Trip 2 (Travel)",
+        "line_item": "Second return airfare + Trip 2 hotel + travel insurance disclosure",
+        "typical_window": "7 to 12 nights",
+        "cost_and_disclosure_note": "Paid directly by patient (standard travel insurance excludes planned dental work)",
+        "buyer_verification_action": "Budget BOTH trips upfront so total savings vs home remain realistic"
+      },
+      {
+        "stage": "Warranty & Home Care",
+        "line_item": "Written 5-part clinic warranty + local home maintenance",
+        "typical_window": "Ongoing",
+        "cost_and_disclosure_note": "Remedial dental work follows clinic written terms; return flights/hotels NOT covered",
+        "buyer_verification_action": "Annual hygiene & X-ray maintenance at home is paid locally; keep UDI serial passport safe"
+      }
+    ],
+    "en_vn_chairside_terminology": [
+      {
+        "english_term": "Dental implant (titanium post)",
+        "vietnamese_term_diacritics": "Trụ implant (cấy ghép implant)",
+        "vietnamese_term_ascii": "Tru implant (cay ghep implant)",
+        "phonetic_guide": "Choo eem-plant (kay gep eem-plant)",
+        "what_to_confirm_in_writing": "Ask for exact manufacturer brand, model line, and country of origin in writing."
+      },
+      {
+        "english_term": "Abutment connector",
+        "vietnamese_term_diacritics": "Khớp nối abutment",
+        "vietnamese_term_ascii": "Khop noi abutment",
+        "phonetic_guide": "Kop noy ah-but-ment",
+        "what_to_confirm_in_writing": "Confirm whether custom or stock abutment is included in the quoted price."
+      },
+      {
+        "english_term": "Zirconia dental crown",
+        "vietnamese_term_diacritics": "Răng sứ Zirconia",
+        "vietnamese_term_ascii": "Rang su Zirconia",
+        "phonetic_guide": "Zahng soo Zeer-koh-nee-ah",
+        "what_to_confirm_in_writing": "Ask which dental lab mills the crown and whether it is monolithic or layered."
+      },
+      {
+        "english_term": "Porcelain veneer",
+        "vietnamese_term_diacritics": "Mặt dán sứ Veneer",
+        "vietnamese_term_ascii": "Mat dan su Veneer",
+        "phonetic_guide": "Maht zahn soo Veh-neer",
+        "what_to_confirm_in_writing": "Ask how many millimetres of natural enamel will be trimmed before agreeing."
+      },
+      {
+        "english_term": "All-on-4 full-arch implants",
+        "vietnamese_term_diacritics": "Trồng răng toàn hàm All-on-4",
+        "vietnamese_term_ascii": "Trong rang toan ham All-on-4",
+        "phonetic_guide": "Chong zahng twahn hahm All-on-4",
+        "what_to_confirm_in_writing": "Confirm whether quote covers implants only or implants plus final fixed bridge."
+      },
+      {
+        "english_term": "3D CBCT jaw scan",
+        "vietnamese_term_diacritics": "Chụp phim CT Cone Beam 3D",
+        "vietnamese_term_ascii": "Chup phim CT Cone Beam 3D",
+        "phonetic_guide": "Choop feem CT Cone Beam 3D",
+        "what_to_confirm_in_writing": "Request a digital copy (DICOM or viewer export) for your home dentist records."
+      },
+      {
+        "english_term": "Bone graft",
+        "vietnamese_term_diacritics": "Ghép xương",
+        "vietnamese_term_ascii": "Ghep xuong",
+        "phonetic_guide": "Gep soo-ung",
+        "what_to_confirm_in_writing": "Ask if bone grafting is required based on 3D CBCT and exact added fee per site."
+      },
+      {
+        "english_term": "Sinus lift",
+        "vietnamese_term_diacritics": "Nâng xoang",
+        "vietnamese_term_ascii": "Nang xoang",
+        "phonetic_guide": "Nung swahng",
+        "what_to_confirm_in_writing": "Confirm open vs closed sinus lift and exact surgeon clearance before flying home."
+      },
+      {
+        "english_term": "Temporary teeth / provisional bridge",
+        "vietnamese_term_diacritics": "Răng tạm",
+        "vietnamese_term_ascii": "Rang tam",
+        "phonetic_guide": "Zahng tahm",
+        "what_to_confirm_in_writing": "Clarify whether temporary teeth are fixed or removable and if included in Trip 1."
+      },
+      {
+        "english_term": "Screw-retained crown or bridge",
+        "vietnamese_term_diacritics": "Phục hình bắt vít",
+        "vietnamese_term_ascii": "Phuc hinh bat vit",
+        "phonetic_guide": "Fook hing baht veet",
+        "what_to_confirm_in_writing": "Preferred for retrievability; ask for torque spec and driver type on your passport."
+      },
+      {
+        "english_term": "Cement-retained crown",
+        "vietnamese_term_diacritics": "Phục hình gắn xi măng",
+        "vietnamese_term_ascii": "Phuc hinh gan xi mang",
+        "phonetic_guide": "Fook hing gahn see mahng",
+        "what_to_confirm_in_writing": "Ask why cement is chosen and how excess subgingival cement is prevented."
+      },
+      {
+        "english_term": "Implant serial / UDI passport",
+        "vietnamese_term_diacritics": "Thẻ bảo hành và mã seri implant",
+        "vietnamese_term_ascii": "The bao hanh va ma seri implant",
+        "phonetic_guide": "Teh bow hahn vah mah seh-ree eem-plant",
+        "what_to_confirm_in_writing": "Collect physical peel-off lot stickers from the sealed boxes opened in front of you."
+      },
+      {
+        "english_term": "Autoclave sterilisation (e.g. steam autoclave)",
+        "vietnamese_term_diacritics": "Hấp tiệt trùng nồi hấp",
+        "vietnamese_term_ascii": "Hap tiet trung noi hap",
+        "phonetic_guide": "Hup tee-et choong noy hup",
+        "what_to_confirm_in_writing": "Ask to see clinic sterilisation records, sealed pouches, and Circular 16/2018 logs."
+      },
+      {
+        "english_term": "Itemized written treatment plan",
+        "vietnamese_term_diacritics": "Kế hoạch điều trị và báo giá chi tiết",
+        "vietnamese_term_ascii": "Ke hoach dieu tri va bao gia chi tiet",
+        "phonetic_guide": "Keh hwahk dee-ew chee vah bow zah chee tee-et",
+        "what_to_confirm_in_writing": "Require every line item (post, abutment, crown, lab, scans, meds) written before starting."
+      },
+      {
+        "english_term": "Written clinic warranty",
+        "vietnamese_term_diacritics": "Giấy bảo hành bằng văn bản",
+        "vietnamese_term_ascii": "Giay bao hanh bang van ban",
+        "phonetic_guide": "Zay bow hahn bahng vahn bahn",
+        "what_to_confirm_in_writing": "Verify all 5 parts: years, parts covered, exclusions, claim steps, return-travel rules."
+      },
+      {
+        "english_term": "Local anaesthetic",
+        "vietnamese_term_diacritics": "Gây tê cục bộ",
+        "vietnamese_term_ascii": "Gay te cuc bo",
+        "phonetic_guide": "Gay teh kook boh",
+        "what_to_confirm_in_writing": "Standard for routine implant placement; confirm medication allergy check."
+      },
+      {
+        "english_term": "IV sedation / twilight sleep",
+        "vietnamese_term_diacritics": "Tiền mê tĩnh mạch",
+        "vietnamese_term_ascii": "Tien me tinh mach",
+        "phonetic_guide": "Tee-en meh ting mahk",
+        "what_to_confirm_in_writing": "Ask if a licensed anaesthesiologist attends and whether performed in a hospital setting."
+      },
+      {
+        "english_term": "Root canal treatment",
+        "vietnamese_term_diacritics": "Điều trị tủy răng",
+        "vietnamese_term_ascii": "Dieu tri tuy rang",
+        "phonetic_guide": "Dee-ew chee twee zahng",
+        "what_to_confirm_in_writing": "Clarify before prep whether any tooth under a crown or veneer needs root canal work."
+      },
+      {
+        "english_term": "Tooth extraction",
+        "vietnamese_term_diacritics": "Nhổ răng",
+        "vietnamese_term_ascii": "Nho rang",
+        "phonetic_guide": "Nyoh zahng",
+        "what_to_confirm_in_writing": "Confirm simple vs surgical extraction fee per tooth in writing."
+      },
+      {
+        "english_term": "Treating dentist practice licence",
+        "vietnamese_term_diacritics": "Giấy phép hành nghề bác sĩ",
+        "vietnamese_term_ascii": "Giay phep hanh nghe bac si",
+        "phonetic_guide": "Zay fep hahn ngeh bahk see",
+        "what_to_confirm_in_writing": "Under Law 15/2023/QH15, ask for the treating surgeon's registered name and scope."
+      }
+    ]
+  }
+}
