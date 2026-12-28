@@ -1,0 +1,46 @@
+{
+  "profile": "tabular-data-package",
+  "name": "vietnam-dental-implant-benchmark-2027",
+  "title": "2027 Vietnam Dental Implant Pricing, Safety & Two-Trip Benchmark Dataset",
+  "version": "2027.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "homepage": "https://www.dentallinkvn.com/vietnam-dental-prices-2027-benchmark-report/",
+  "resources": [
+    {
+      "name": "prices_2027",
+      "path": "vietnam_dental_prices_2027_global_benchmark.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "vetting_18_checks",
+      "path": "vietnam_clinic_vetting_18_checks_law15_2023.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "two_trip_budget",
+      "path": "two_trip_implant_budget_components_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "en_vn_terminology",
+      "path": "en_vn_chairside_dental_terminology_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "combined_bundle",
+      "path": "vietnam_dental_benchmark_2027_combined.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
