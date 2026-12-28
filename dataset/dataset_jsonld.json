@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Vietnam Dental Implant Pricing, Law 15/2023 Clinic Vetting & Two-Trip Budget Benchmark Dataset",
+  "description": "Open cross-border benchmark dataset comparing verified 2027 dental implant and All-on-4 starting prices in Ho Chi Minh City and Hanoi against published fee guides in Australia, New Zealand, the United States, the United Kingdom, and Canada, paired with an 18-point statutory clinic vetting matrix (Law 15/2023/QH15, Decree 96/2023/ND-CP, Circular 16/2018/TT-BYT), a two-trip budget checklist, and 20 English-Vietnamese chairside dental terms.",
+  "url": "https://www.dentallinkvn.com/vietnam-dental-prices-2027-benchmark-report/",
+  "version": "2027.1.0",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "inLanguage": [
+    "en",
+    "vi"
+  ],
+  "spatialCoverage": [
+    {
+      "@type": "Place",
+      "name": "Ho Chi Minh City, Vietnam"
+    },
+    {
+      "@type": "Place",
+      "name": "Hanoi, Vietnam"
+    }
+  ],
+  "keywords": [
+    "Vietnam dental implant prices 2027",
+    "All-on-4 Vietnam cost benchmark",
+    "Vietnam Law 15/2023/QH15 dental clinic licensing",
+    "Decree 96/2023/ND-CP",
+    "Circular 16/2018/TT-BYT autoclave sterilisation",
+    "two-trip dental implant budget Vietnam",
+    "English Vietnamese dental terminology"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Williams",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Dental Link Vietnam",
+      "url": "https://www.dentallinkvn.com/"
+    }
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "Dental Link Vietnam",
+    "url": "https://www.dentallinkvn.com/",
+    "email": "info@dentallinkvn.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Dental Link Vietnam",
+    "url": "https://www.dentallinkvn.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "vietnam_dental_prices_2027_global_benchmark.csv",
+      "contentUrl": "https://raw.githubusercontent.com/ryanshernat/vietnam-dental-implant-benchmark-2027/main/dataset/vietnam_dental_prices_2027_global_benchmark.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "vietnam_clinic_vetting_18_checks_law15_2023.csv",
+      "contentUrl": "https://raw.githubusercontent.com/ryanshernat/vietnam-dental-implant-benchmark-2027/main/dataset/vietnam_clinic_vetting_18_checks_law15_2023.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "two_trip_implant_budget_components_2027.csv",
+      "contentUrl": "https://raw.githubusercontent.com/ryanshernat/vietnam-dental-implant-benchmark-2027/main/dataset/two_trip_implant_budget_components_2027.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "en_vn_chairside_dental_terminology_2027.csv",
+      "contentUrl": "https://raw.githubusercontent.com/ryanshernat/vietnam-dental-implant-benchmark-2027/main/dataset/en_vn_chairside_dental_terminology_2027.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "name": "vietnam_dental_benchmark_2027_combined.json",
+      "contentUrl": "https://raw.githubusercontent.com/ryanshernat/vietnam-dental-implant-benchmark-2027/main/dataset/vietnam_dental_benchmark_2027_combined.json"
+    }
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25723392"
+}
